@@ -1,0 +1,72 @@
+# Dirt Town Cab for Stream Deck
+
+**[Download the Windows beta · 1.17.1](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.1-beta.1/DirtTownCab-1.17.1-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.1-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
+
+Survey a road on foot, set the excavator’s offset, then see how many loads it takes to build it. Dirt Town Cab changes pages as you change seats. Use your regular controls to drive and dig. Put live readings, accessories, attachments and grade settings on the deck.
+
+I built this for the **32-key Stream Deck XL**. All other Stream Deck variants, Corsair keyboard layouts and XENEON EDGE support are **purely experimental**. If you try one, I’d love to hear how it went.
+
+Free for **personal, noncommercial use only**. No game mods, separate telemetry program or server changes required. [Buy me a coffee](https://buymeacoffee.com/electrifieo) if you’d like to support development. It’s entirely optional.
+
+## Get started
+
+1. Download **[DirtTownCab-1.17.1-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.1-beta.1/DirtTownCab-1.17.1-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
+2. Open **com.dirttowncab.deck.streamDeckPlugin**. Accept the installation and the matching bundled profile. If updating the community version, keep your existing profile.
+3. Select the profile in Stream Deck. Load a site, get into a stock machine and unpause. Look for **LIVE** at the upper right. Keep Dirt Town in front and try **View** while parked.
+
+Want to try it first? Open **Preview.html** in the extracted folder for an interactive XL simulation. It sends no game input. **Device layouts.html** shows the other layouts and includes a profile maker for touch displays.
+
+## In the cab · set an offset
+
+| 01 · Excavator | 02 · Offset keypad |
+| --- | --- |
+| [![XL excavator panel with Pages and a gold Offset key](showcase/01-Cab.png)](showcase/01-Cab.png) | [![Offset keypad showing 0.05 m entered, 0.06 m rounded and 21.52 m target](showcase/02-Offset.png)](showcase/02-Offset.png) |
+
+Tap **Pages → Gauges** to browse readings. Tap **Return** at the top right to follow your active machine again. The gold **Tap to Set** strip marks readings you can edit.
+
+1. In the preview, choose **Excavator**. Tap **Offset** in the top row, fifth key. Enter `0.05` for the new total offset in metres.
+2. Check **Rounded** and **New Target**. On this machine the available steps are 2 cm apart. Entering +0.05 m selects +0.06 m. With a base grade of 21.46 m, the new target is **21.52 m**.
+3. Tap the green **Set** beside the decimal, or choose **Lower → Set** for +0.04 m. **Cancel** backs out before applying a change.
+
+In the game, park first and keep clear of the tool. Grade hold can move it when the target changes.
+
+## On foot · measure a line and set its grade
+
+| 03 · Two-stake survey | 04 · Set Grade keypad |
+| --- | --- |
+| [![Two blue stakes with 0.50 m rise, 10 m run, 2 percent ground grade and 5 percent marked grade](showcase/03-Survey.png)](showcase/03-Survey.png) | [![Set Grade keypad moving A to 31.000 m while holding B at 31.420 m](showcase/04-Set-Grade.png)](showcase/04-Set-Grade.png) |
+
+1. Choose **On foot → Tool Belt → Stakes**. Pick **Survey A → Blue → #4**, then **Survey B → Blue → #3**. You can pick both from the deck without walking to them.
+2. Compare the teal **Current Grade** of the ground (+2%) with the gold **Set Grade** between the marks (+5%). B is 0.50 m above A over 10 m of horizontal run. The XL also shows slope distance, estimated terrain distance and a north-up bearing.
+3. To change A, check **Simulate pressing F** in the preview. In game, look at Blue #4 and press **F**. Tap **Set Grade**. Verify **Move A** and **Hold B**.
+4. Enter `4.21` for 4.21%. With 2 cm height steps over 10 m, the nearest available result is **+4.20%**. Check **New A** at **31.000 m**. B stays at **31.420 m**.
+5. Tap **Set** to apply or **Cancel** to leave both heights alone. The sign starts from the ground grade. Use **±** to change it. **Outside Current Limit** blocks the change.
+
+On the survey page, **Reverse** swaps the direction. **Clear** removes your two selections and leaves both stakes in the ground.
+
+## One site, two scoreboards
+
+| 05 · Hauler | 06 · Dirt bike |
+| --- | --- |
+| [![Hauler showing 71.04 tonnes moved in four loads and five dump passes](showcase/05-Hauler.png)](showcase/05-Hauler.png) | [![Dirt bike showing last jump, best jump, airtime, rise and ride time](showcase/06-Dirt-Bike.png)](showcase/06-Dirt-Bike.png) |
+
+**Hauler** tracks payload, tonnes hauled, loads, dump passes, average load and trip distance. Empty one bed in two passes and it counts as one load and two dumps. Keep the profile active through unloading. Tap **Reset Trip** twice within four seconds to clear the hauler totals.
+
+**Dirt bike** tracks speed, airtime, rise and estimated jump distance. Land a jump to set a record. Getting off resets ride time. The trip and jump records stay until you reset them. On foot, tap **Views → Dirt Bike** at the top right to recall them.
+
+## Make it yours
+
+Keep the supplied automatic layout or edit individual **Cab Panel Key** assignments for one page or all pages. For a single shortcut, drag **Dirt Town Cab → Simple Button** onto a spare key, choose **Game function** or **Live instrument**, select a control or gauge and click **Apply**.
+
+The smaller profiles use **More** and **Home** to navigate. The download also includes optional profiles and setup instructions in **Start Here.txt**. The sample screens above show the XL with simulated readings.
+
+## Compatibility and feedback
+
+- Windows 10 or 11 x64, .NET Framework 4.8 and Stream Deck 6.6 or later. Use a Stream Deck app version that supports your hardware.
+- Live gauges target **Dirt Town 0.2.0, Steam build 27535554**. While the profile is visible, the plugin reads the compatible local game process with read-only access. Controls send supported keyboard bindings to the focused game. Other builds may have limited readings.
+- Stock vehicles are the main focus. Recognized Workshop machines get an information-only display using available readings. Unsupported values can be blank.
+- [Tell me which device you tried](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml), what worked and what you’d change. Reports are public. Please leave out personal details, file paths, device exports and raw logs.
+
+[All release notes](CHANGELOG.md) · [Personal use license](LICENSE) · [Optional support](https://buymeacoffee.com/electrifieo)
+
+This is an independent community project. You may modify it for personal use and share copies for free under the included license. Sales and commercial use are prohibited.

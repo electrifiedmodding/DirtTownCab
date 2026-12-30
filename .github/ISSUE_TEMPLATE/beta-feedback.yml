@@ -1,0 +1,70 @@
+name: Stream Deck beta feedback
+description: Report a working setup, a problem or a layout suggestion for Dirt Town Cab.
+title: "[Beta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Dirt Town Cab! A quick confirmation that a profile works is helpful too.
+
+        This report is public. Leave out account details, serial numbers, file paths, raw logs, exported profiles and saves.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Which device did you try?
+      options:
+        - Stream Deck Mini (6 keys)
+        - Stream Deck Neo (8 keys)
+        - Stream Deck + (8 keys)
+        - Stream Deck (15 keys)
+        - Stream Deck MK.2 (15 keys)
+        - Stream Deck XL (32 keys)
+        - Stream Deck + XL (36 keys)
+        - Stream Deck Scissor Keys
+        - Stream Deck Pedal
+        - Stream Deck Mobile
+        - Virtual Stream Deck
+        - Corsair G-keys
+        - Corsair Galleon 100 SD
+        - Corsair XENEON EDGE
+        - Other or virtual device
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options:
+        - Worked as expected
+        - Profile import or setup problem
+        - Blank or incorrect readings
+        - Button or menu problem
+        - Layout or readability suggestion
+        - Other feedback
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions, if known
+      description: Include the plugin, Stream Deck app, Dirt Town build and Windows version if available.
+      placeholder: "Dirt Town Cab 1.17.1 beta 1, Stream Deck app …, Dirt Town …, Windows …"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: What did you test?
+      options:
+        - label: Installation and automatic profile import
+        - label: Seat changes, speed and range
+        - label: More, Home, Next or returning to the live view
+        - label: Switches, attachments or grade choices
+        - label: On-foot tools, stake survey or numeric entry
+        - label: Other features
+  - type: textarea
+    id: details
+    attributes:
+      label: What worked or what would you change?
+      description: Mention the vehicle or tool and whether you used a controller or keyboard. For a problem, include the button sequence, expected behavior and what happened.
+      placeholder: "I used a Mini in the loader. More → Ranges showed all four ranges and Home returned to the loader."
+    validations:
+      required: true
