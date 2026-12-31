@@ -1,6 +1,15 @@
-# Dirt Town Cab 1.17.2 · Windows beta
+# Dirt Town Cab 1.17.3 · Windows beta
 
 Built for **Stream Deck XL**. All other Stream Deck variants, Corsair keyboards and XENEON EDGE are experimental. Free for personal, noncommercial use only.
+
+## 1.17.3 · Read-only keys and Grid mode
+
+- Added a thin outline to read-only gauges, records, stake counts, compass, grade guidance and other information across layouts. Controls retain the short top bar. Blank keys stay blank.
+- Kept editable values distinct with their gold **Tap to Set** strip. Menu readouts, compact keypad navigation and standalone instruments follow the same rule.
+- **Grid** shows **ON**, **OFF** or **AUTO** from Dirt Town’s local settings, including changes made outside Stream Deck. The key keeps its usual binding and conflict handling. The grid icon remains when a mode is unavailable.
+- Updated the offline previews and guides. Fixed the truck page tooltip while its Wheel menu is open. Added tests for border visibility at multiple key sizes, selection menus, custom controls, Grid changes and missing settings. Existing profiles and settings carry over.
+- Refreshed all six illustrated XL examples to show the new key styling and updated the GitHub feedback form’s version example.
+- The new layout was confirmed on a physical Stream Deck XL. Automated tests passed 4,971 checks and covered 606 simulated panel views. Other Stream Deck models, Corsair keyboard layouts and XENEON EDGE remain experimental.
 
 ## 1.17.2 · Multiplayer on foot
 

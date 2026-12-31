@@ -48,7 +48,7 @@ body:
     attributes:
       label: Versions, if known
       description: Include the plugin, Stream Deck app, Dirt Town build and Windows version if available.
-      placeholder: "Dirt Town Cab 1.17.1 beta 1, Stream Deck app …, Dirt Town …, Windows …"
+      placeholder: "Dirt Town Cab 1.17.3 beta 1, Stream Deck app …, Dirt Town …, Windows …"
   - type: checkboxes
     id: checks
     attributes:

@@ -1,8 +1,8 @@
 # Dirt Town Cab for Stream Deck
 
-**[Download the Windows beta · 1.17.2](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.2-beta.1/DirtTownCab-1.17.2-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.2-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
+**[Download the Windows beta · 1.17.3](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.3-beta.1/DirtTownCab-1.17.3-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.3-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
 
-**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.2-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile. This build restores the on-foot page for multiplayer guests.
+**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.3-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
 
 Survey a road on foot, set the excavator’s offset, then see how many loads it takes to build it. Dirt Town Cab changes pages as you change seats. Use your regular controls to drive and dig. Put live readings, accessories, attachments and grade settings on the deck.
 
@@ -12,11 +12,17 @@ Free for **personal, noncommercial use only**. No game mods, separate telemetry 
 
 ## Get started
 
-1. Download **[DirtTownCab-1.17.2-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.2-beta.1/DirtTownCab-1.17.2-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
+1. Download **[DirtTownCab-1.17.3-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.3-beta.1/DirtTownCab-1.17.3-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
 2. Open **com.dirttowncab.deck.streamDeckPlugin**. Accept the installation and the matching bundled profile. If updating the community version, keep your existing profile.
 3. Select the profile in Stream Deck. Load a site, get into a stock machine and unpause. Look for **LIVE** at the upper right. Keep Dirt Town in front and try **View** while parked.
 
 Want to try it first? Open **Preview.html** in the extracted folder for an interactive XL simulation. It sends no game input. **Device layouts.html** shows the other layouts and includes a profile maker for touch displays.
+
+## Reading the keys
+
+A thin outline around all four sides marks a **read-only** key. Look for a short bar at the top of a control and a double bar on a hold control. The gold **Tap to Set** strip opens a number pad. While a selection menu is open, the upper rows keep their readings and show which keys are temporarily read-only.
+
+**Grid** shows **ON**, **OFF** or **AUTO** above the assigned shortcut. Changing the mode with a controller or keyboard updates the key too. In **AUTO**, Dirt Town decides when to draw the grid. If the saved mode is unavailable, the key shows the grid icon.
 
 ## In the cab · set an offset
 
