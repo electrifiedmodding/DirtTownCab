@@ -1,8 +1,8 @@
 # Dirt Town Cab for Stream Deck
 
-**[Download the Windows beta · 1.17.3](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.3-beta.1/DirtTownCab-1.17.3-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.3-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
+**[Download the Windows beta · 1.17.7](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.7-beta.1/DirtTownCab-1.17.7-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.7-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
 
-**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.3-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
+**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.7-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
 
 Survey a road on foot, set the excavator’s offset, then see how many loads it takes to build it. Dirt Town Cab changes pages as you change seats. Use your regular controls to drive and dig. Put live readings, accessories, attachments and grade settings on the deck.
 
@@ -12,7 +12,7 @@ Free for **personal, noncommercial use only**. No game mods, separate telemetry 
 
 ## Get started
 
-1. Download **[DirtTownCab-1.17.3-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.3-beta.1/DirtTownCab-1.17.3-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
+1. Download **[DirtTownCab-1.17.7-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.7-beta.1/DirtTownCab-1.17.7-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
 2. Open **com.dirttowncab.deck.streamDeckPlugin**. Accept the installation and the matching bundled profile. If updating the community version, keep your existing profile.
 3. Select the profile in Stream Deck. Load a site, get into a stock machine and unpause. Look for **LIVE** at the upper right. Keep Dirt Town in front and try **View** while parked.
 
@@ -22,9 +22,19 @@ Want to try it first? Open **Preview.html** in the extracted folder for an inter
 
 A thin outline around all four sides marks a **read-only** key. Look for a short bar at the top of a control and a double bar on a hold control. The gold **Tap to Set** strip opens a number pad. While a selection menu is open, the upper rows keep their readings and show which keys are temporarily read-only.
 
-**Grid** shows **ON**, **OFF** or **AUTO** above the assigned shortcut. Changing the mode with a controller or keyboard updates the key too. In **AUTO**, Dirt Town decides when to draw the grid. If the saved mode is unavailable, the key shows the grid icon.
+**Grid** follows the live **ON**, **OFF** or **AUTO** setting even when you change it with a controller or keyboard. In **AUTO**, Dirt Town decides when to draw the grid. If live data is unavailable, the key shows the saved mode or a grid icon.
 
-## In the cab · set an offset
+## Camera zoom and quick offset changes
+
+| Camera controls | Offset controls before typing |
+| --- | --- |
+| [![Zoom Out and Zoom In below Return on the excavator](showcase/Zoom.png)](showcase/Zoom.png) | [![Offset minus and plus stacked above Set](showcase/Offset-Steps.png)](showcase/Offset-Steps.png) |
+
+**Zoom** stays beside **View** on every stock vehicle, even when you switch input devices. On a compact panel, choose **More → System**. Keep Dirt Town focused and the pointer over the game window. Tap **Zoom Out** or **Zoom In** for one wheel step, or hold for up to eight seconds. Tap **Return** to go back. **View** still changes cameras in one tap.
+
+**Offset** opens the keypad on the dozer, excavator and both loaders. With the entry empty, tap **−** or **+** above **Set** to change the offset immediately by one step. Wait for the game to confirm each step. **Return** keeps the change. Once you type a number, **Lower** and **Higher** preview the nearest available settings. Tap **Set** to apply your choice.
+
+## In the cab · enter an offset
 
 | 01 · Excavator | 02 · Offset keypad |
 | --- | --- |
@@ -66,13 +76,15 @@ On the survey page, **Reverse** swaps the direction. **Clear** removes your two 
 
 Keep the supplied automatic layout or edit individual **Cab Panel Key** assignments for one page or all pages. For a single shortcut, drag **Dirt Town Cab → Simple Button** onto a spare key, choose **Game function** or **Live instrument**, select a control or gauge and click **Apply**.
 
+You can assign **Camera zoom** to another panel key or add **Zoom In** and **Zoom Out** as separate buttons. If the corner key has a custom assignment, including **Wheel** or **Blank key**, choose **Original layout → Apply** on that key to restore Zoom.
+
 The smaller profiles use **More** and **Home** to navigate. The download also includes optional profiles and setup instructions in **Start Here.txt**. The sample screens above show the XL with simulated readings.
 
 ## Compatibility and feedback
 
 - Windows 10 or 11 x64, .NET Framework 4.8 and Stream Deck 6.6 or later. Use a Stream Deck app version that supports your hardware.
-- Live gauges target **Dirt Town 0.2.0, Steam build 27535554**. While the profile is visible, the plugin reads the compatible local game process with read-only access. Controls send supported keyboard bindings to the focused game. Other builds may have limited readings.
-- Stock vehicles are the main focus. Recognized Workshop machines get an information-only display using available readings. Unsupported values can be blank.
+- Live gauges target **Dirt Town 0.2.0, Steam build 27535554**. While the profile is visible, the plugin reads the compatible local game process with read-only access. Controls send supported keyboard bindings and camera zoom wheel steps to the focused game. Other builds may have limited readings.
+- Stock vehicles are the main focus. Verified Workshop cabs offer **Zoom** and available readings. Vehicle switches stay disabled. Unverified seats show **Info Only**. Unsupported values can be blank.
 - [Tell me which device you tried](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml), what worked and what you’d change. Reports are public. Please leave out personal details, file paths, device exports and raw logs.
 
 [All release notes](CHANGELOG.md) · [Personal use license](LICENSE) · [Optional support](https://buymeacoffee.com/electrifieo)

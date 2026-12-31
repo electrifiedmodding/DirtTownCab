@@ -1,6 +1,34 @@
-# Dirt Town Cab 1.17.3 · Windows beta
+# Dirt Town Cab 1.17.7 · Windows beta
 
 Built for **Stream Deck XL**. All other Stream Deck variants, Corsair keyboards and XENEON EDGE are experimental. Free for personal, noncommercial use only.
+
+## 1.17.7 · Live Grid and vehicle Zoom
+
+- **Grid** follows Dirt Town’s live **ON**, **OFF** and **AUTO** setting. The key can refresh before the game saves the change, including changes made outside Stream Deck. The saved mode remains a fallback if the live reading is unavailable.
+- **Zoom** stays beside **View** on every stock vehicle, including the excavator, with any input device. Find it under **More → System** on compact panels. Tap or hold **Zoom Out** or **Zoom In**, then tap **Return**. The offline preview now shows Zoom by default.
+- Verified Workshop cabs also offer camera zoom. Machine switches stay disabled. The last stake color moves one key up to make room on the XL. Unverified seats keep the information screen.
+- Existing profiles carry over. Custom keys, including **Wheel** and **Blank key**, still take precedence on stock screens. Choose **Original layout → Apply** to restore Zoom on a customized corner key.
+- Confirmed **Zoom** and live **Grid** on a physical Stream Deck XL. The build passed 5,313 automated checks and a tour of 607 simulated panel views. Other Stream Deck models, Corsair keyboard layouts and XENEON EDGE remain experimental.
+- Updated the six XL examples, added illustrated instructions for zoom and single offset steps, and updated the beta feedback form.
+
+## 1.17.6 · Steady offset keys
+
+- Fixed the keypad flashing gray when tapping **Offset −** or **Offset +**. The keys keep their colors and positions while Dirt Town confirms each step. **Current**, **Target** and **To Grade** continue to update with the game.
+- The keypad still waits for confirmation before accepting another step. Machine limits and errors remain visible. Applying a typed value with **Set** keeps the progress display and **Stop** button.
+- Added checks for unnecessary key redraws on XL and compact panels, including rapid taps and early game replies. Existing profiles carry over.
+
+## 1.17.5 · Offset keypad
+
+- Moved the two offset step controls into **Offset → Tap to Set** on the dozer, excavator and both loaders. The two former XL positions below Grade and Stakes are free for customization. Existing assignments still work.
+- On an empty vehicle keypad, **−** and **+** immediately apply one machine step. The XL stacks **−**, **+** and **Set** in one column. **Return** keeps confirmed changes. The keypad waits for the game before accepting another step.
+- Typing a number changes the pair to **Lower** and **Higher** for previewing adjacent values. **Set** applies the preview. **Reset** previews zero. Stake height and survey grade keep their own keypads.
+- Updated compact layouts, the offline demo, setup instructions and tests for the new positions, step limits, binding changes and missing game responses.
+
+## 1.17.4 · Vehicle camera zoom
+
+- Introduced **Zoom** beside **View** for controllers and joysticks. Version 1.17.7 keeps it there for all input devices. Compact panels use **More → System**. Custom assignments, including Wheel and Blank key, take priority.
+- Tap **Zoom Out** or **Zoom In** for one mouse-wheel step, or hold to repeat for up to eight seconds. **Return** restores the vehicle layout. Keep the game focused and the pointer over its window. The upper two XL rows keep showing instruments.
+- Added **Camera zoom** as an optional panel shortcut and separate **Zoom In** and **Zoom Out** functions for panel keys and Simple Buttons. The optional Input gauge can show joystick activity. Updated the offline preview, setup guide and automated tests. Existing profiles carry over.
 
 ## 1.17.3 · Read-only keys and Grid mode
 
@@ -100,6 +128,6 @@ The new device profiles have been tested in software. Physical-device feedback i
 
 ## Compatibility and permission
 
-Live readings target Dirt Town 0.2.0 on Steam, build 27535554, on Windows x64. The plugin reads the compatible local game process while visible and sends bound keyboard input to the focused game. See README.md for limitations.
+Live readings target Dirt Town 0.2.0 on Steam, build 27535554, on Windows x64. The plugin reads the compatible local game process while visible and sends bound keyboard input and camera zoom wheel steps to the focused game. See README.md for limitations.
 
 Free for personal, noncommercial use. You can modify and share copies for free under the included [license](LICENSE). Sales and commercial use are prohibited. This is an independent community project.

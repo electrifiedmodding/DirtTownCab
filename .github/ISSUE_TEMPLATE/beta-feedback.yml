@@ -48,7 +48,7 @@ body:
     attributes:
       label: Versions, if known
       description: Include the plugin, Stream Deck app, Dirt Town build and Windows version if available.
-      placeholder: "Dirt Town Cab 1.17.3 beta 1, Stream Deck app …, Dirt Town …, Windows …"
+      placeholder: "Dirt Town Cab 1.17.7 beta 1, Stream Deck app …, Dirt Town …, Windows …"
   - type: checkboxes
     id: checks
     attributes:
@@ -57,6 +57,8 @@ body:
         - label: Installation and automatic profile import
         - label: Seat changes, speed and range
         - label: More, Home, Next or returning to the live view
+        - label: Camera zoom or live Grid mode
+        - label: Offset steps or keypad
         - label: Switches, attachments or grade choices
         - label: On-foot tools, stake survey or numeric entry
         - label: Other features
@@ -64,7 +66,7 @@ body:
     id: details
     attributes:
       label: What worked or what would you change?
-      description: Mention the vehicle or tool and whether you used a controller or keyboard. For a problem, include the button sequence, expected behavior and what happened.
+      description: Mention the vehicle or tool and whether you used a controller, joystick or keyboard. For a problem, include the button sequence, expected behavior and what happened.
       placeholder: "I used a Mini in the loader. More → Ranges showed all four ranges and Home returned to the loader."
     validations:
       required: true
