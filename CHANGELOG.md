@@ -1,6 +1,12 @@
-# Dirt Town Cab 1.17.1 · Windows beta
+# Dirt Town Cab 1.17.2 · Windows beta
 
 Built for **Stream Deck XL**. All other Stream Deck variants, Corsair keyboards and XENEON EDGE are experimental. Free for personal, noncommercial use only.
+
+## 1.17.2 · Multiplayer on foot
+
+- Fixed a mostly blank vehicle information page when walking as a multiplayer guest. The deck recognizes numbered player characters and restores the on-foot layout, tool belt and stake survey.
+- Recheck the local player, seat and ownership after reading the walking tools. A change during the sample causes the plugin to discard that sample.
+- Verified the on-foot page and tool changes in a read-only multiplayer preview. Added tests for guest navigation, stakes, mounted players and ownership changes. Existing profiles and settings carry over.
 
 ## 1.17.1 · Pages and beta distribution
 
