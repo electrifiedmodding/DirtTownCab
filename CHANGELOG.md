@@ -1,6 +1,26 @@
-# Dirt Town Cab 1.17.7 · Windows beta
+# Dirt Town Cab 1.17.10 · Windows beta
 
 Built for **Stream Deck XL**. All other Stream Deck variants, Corsair keyboards and XENEON EDGE are experimental. Free for personal, noncommercial use only.
+
+## 1.17.10 · Vehicle Zoom shows what a tap will do
+
+- The bottom-right **Vehicle Zoom** key on **On Foot** shows your current layout. Look for **Tap for 2 keys** to put **Zoom Out · View · Zoom In** on the bottom row, or **Tap for 1 key** to restore the default menu.
+- On compact panels, open **More → System → Vehicle Zoom** while on foot. Both directions stay together under **More → System** in the vehicle.
+- Updated the offline preview, Stream Deck help, illustrated XL guide and feedback form. The build passed 5,546 automated checks and a tour of 607 simulated panel views. All 32 keys rendered in a read-only XL profile check. Other Stream Deck models, Corsair keyboard layouts and XENEON EDGE remain experimental.
+
+## 1.17.9 · Drill depth and zoom settings on foot
+
+- Equip **Drill** to see live **Drill Depth** on the XL’s second key. It measures metres along the hole, including angled holes. The reading uses the game’s drilling progress and configured length. Green **FULL** appears at 100% progress, even if you keep holding the drill.
+- **Last Hole** shows the last completed depth from your own drilling log for the current site while the drill is idle. A new hole starts at zero. Switching to Rock Anchor or another tool hides the gauge. Compact panels use the **Last Stake** position. Stake information stays available under **More → Details**.
+- In multiplayer, readings of 1.06 m and 1.50 m matched the host. Tests cover invalid samples, the full indicator, tool and site changes, and excluding other players’ results.
+- Added an on-foot switch for choosing one or two vehicle zoom keys. Its original **Zoom Keys** label changed to **Vehicle Zoom** in 1.17.10. The switch and the Stream Deck app share one setting per profile. Stake paging, keypads and tool selection still take priority.
+
+## 1.17.8 · Optional two-button zoom
+
+- The single **Zoom** menu remains the default. To change it in Stream Deck, select the bottom-right **Cab Panel Key** (key 32 on the XL, **More** on compact layouts). Choose **Zoom keys → Two buttons** or **One button**, then **Apply**.
+- **View** stays between both zoom directions on stock XL vehicle pages. Tap to zoom one step or hold to repeat. Verified Workshop cabs keep their stake counts and offer both directions.
+- With two zoom keys, the bike, truck and hauler put **Reset Trip** on the trip distance key. Tap twice within four seconds to confirm. The track feeder moves **Log** beside **Record Take**. Custom keys take priority. If the pair cannot fit, that page keeps its original layout.
+- Added both layouts to the offline preview and tests for switching layouts, restoring defaults, input checks and trip reset confirmation.
 
 ## 1.17.7 · Live Grid and vehicle Zoom
 

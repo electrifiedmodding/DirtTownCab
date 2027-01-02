@@ -1,8 +1,8 @@
 # Dirt Town Cab for Stream Deck
 
-**[Download the Windows beta · 1.17.7](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.7-beta.1/DirtTownCab-1.17.7-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.7-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
+**[Download the Windows beta · 1.17.10](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.10-beta.1/DirtTownCab-1.17.10-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.10-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
 
-**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.7-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
+**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.10-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
 
 Survey a road on foot, set the excavator’s offset, then see how many loads it takes to build it. Dirt Town Cab changes pages as you change seats. Use your regular controls to drive and dig. Put live readings, accessories, attachments and grade settings on the deck.
 
@@ -12,7 +12,7 @@ Free for **personal, noncommercial use only**. No game mods, separate telemetry 
 
 ## Get started
 
-1. Download **[DirtTownCab-1.17.7-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.7-beta.1/DirtTownCab-1.17.7-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
+1. Download **[DirtTownCab-1.17.10-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.10-beta.1/DirtTownCab-1.17.10-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
 2. Open **com.dirttowncab.deck.streamDeckPlugin**. Accept the installation and the matching bundled profile. If updating the community version, keep your existing profile.
 3. Select the profile in Stream Deck. Load a site, get into a stock machine and unpause. Look for **LIVE** at the upper right. Keep Dirt Town in front and try **View** while parked.
 
@@ -24,13 +24,29 @@ A thin outline around all four sides marks a **read-only** key. Look for a short
 
 **Grid** follows the live **ON**, **OFF** or **AUTO** setting even when you change it with a controller or keyboard. In **AUTO**, Dirt Town decides when to draw the grid. If live data is unavailable, the key shows the saved mode or a grid icon.
 
+## Drill depth and vehicle zoom
+
+| Drill equipped · full depth | Excavator · two zoom keys |
+| --- | --- |
+| [![Drill Depth showing 1.50 m and FULL beside Pages](showcase/Drill-Full.png)](showcase/Drill-Full.png) | [![Zoom Out, View and Zoom In on the excavator’s bottom row](showcase/Zoom-Pair.png)](showcase/Zoom-Pair.png) |
+
+**Check the hole as you drill.** Open **Tool Belt → Drill**. The second key on the XL shows metres along the hole. Green **FULL** means you’ve reached the drill’s limit. After you stop, **Last Hole** shows your completed depth for this site. Equip another tool to restore the usual gauges.
+
+**Choose your camera controls.** While on foot, tap **Vehicle Zoom** at bottom right. The picture shows the current layout and the gold strip tells you what tapping will do. Your profile remembers the choice.
+
+![Vehicle Zoom menu with Tap for 2 keys and separate Out and In keys with Tap for 1 key](showcase/Vehicle-Zoom.png)
+
+- **Tap for 2 keys** puts **Zoom Out · View · Zoom In** together in the vehicle. On the bike, truck and hauler, tap the trip distance key twice within four seconds to reset. On the track feeder, **Log** moves next to **Record Take**.
+- **Tap for 1 key** restores the default **Zoom** menu beside **View**.
+- **Compact profiles** offer the switch under **More → System → Vehicle Zoom** on foot. In the vehicle, open **More → System** to use the controls. Custom keys take priority on all profiles.
+
 ## Camera zoom and quick offset changes
 
 | Camera controls | Offset controls before typing |
 | --- | --- |
 | [![Zoom Out and Zoom In below Return on the excavator](showcase/Zoom.png)](showcase/Zoom.png) | [![Offset minus and plus stacked above Set](showcase/Offset-Steps.png)](showcase/Offset-Steps.png) |
 
-**Zoom** stays beside **View** on every stock vehicle, even when you switch input devices. On a compact panel, choose **More → System**. Keep Dirt Town focused and the pointer over the game window. Tap **Zoom Out** or **Zoom In** for one wheel step, or hold for up to eight seconds. Tap **Return** to go back. **View** still changes cameras in one tap.
+With the default layout, **Zoom** stays beside **View** on every stock vehicle, even when you switch input devices. On a compact panel, choose **More → System**. Keep Dirt Town focused and the pointer over the game window. Tap **Zoom Out** or **Zoom In** for one wheel step, or hold for up to eight seconds. Tap **Return** to leave the zoom menu. Separate zoom keys keep the vehicle page open. **View** still changes cameras in one tap.
 
 **Offset** opens the keypad on the dozer, excavator and both loaders. With the entry empty, tap **−** or **+** above **Set** to change the offset immediately by one step. Wait for the game to confirm each step. **Return** keeps the change. Once you type a number, **Lower** and **Higher** preview the nearest available settings. Tap **Set** to apply your choice.
 
