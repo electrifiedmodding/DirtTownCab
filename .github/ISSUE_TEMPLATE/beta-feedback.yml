@@ -48,7 +48,7 @@ body:
     attributes:
       label: Versions, if known
       description: Include the plugin, Stream Deck app, Dirt Town build and Windows version if available.
-      placeholder: "Dirt Town Cab 1.17.10 beta 1, Stream Deck app …, Dirt Town …, Windows …"
+      placeholder: "Dirt Town Cab 1.17.12 beta 1, Stream Deck app …, Dirt Town …, Windows …"
   - type: checkboxes
     id: checks
     attributes:
@@ -59,6 +59,7 @@ body:
         - label: More, Home, Next or returning to the live view
         - label: Vehicle Zoom layout, zoom controls or live Grid mode
         - label: Drill Depth, Full indicator or Last Hole
+        - label: Mark Height, live cut or fill, or multiplayer stake editing
         - label: Offset steps or keypad
         - label: Switches, attachments or grade choices
         - label: On-foot tools, stake survey or numeric entry

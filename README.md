@@ -1,8 +1,8 @@
 # Dirt Town Cab for Stream Deck
 
-**[Download the Windows beta · 1.17.10](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.10-beta.1/DirtTownCab-1.17.10-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.10-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
+**[Download the Windows beta · 1.17.12](<https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.12-beta.1/DirtTownCab-1.17.12-beta.1-Windows-x64.zip>)**  ·  [Release notes](https://github.com/electrifiedmodding/DirtTownCab/releases/tag/v1.17.12-beta.1)  ·  [Report a result](https://github.com/electrifiedmodding/DirtTownCab/issues/new?template=beta-feedback.yml)
 
-**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.10-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
+**[Update an existing installation](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.12-beta.1/com.dirttowncab.deck.streamDeckPlugin)**. Open the plugin file, accept the update and keep your current profile.
 
 Survey a road on foot, set the excavator’s offset, then see how many loads it takes to build it. Dirt Town Cab changes pages as you change seats. Use your regular controls to drive and dig. Put live readings, accessories, attachments and grade settings on the deck.
 
@@ -12,7 +12,7 @@ Free for **personal, noncommercial use only**. No game mods, separate telemetry 
 
 ## Get started
 
-1. Download **[DirtTownCab-1.17.10-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.10-beta.1/DirtTownCab-1.17.10-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
+1. Download **[DirtTownCab-1.17.12-beta.1-Windows-x64.zip](https://github.com/electrifiedmodding/DirtTownCab/releases/download/v1.17.12-beta.1/DirtTownCab-1.17.12-beta.1-Windows-x64.zip)** and extract it. The installer is in the Windows ZIP. GitHub’s automatic source archives contain this page and the sample images.
 2. Open **com.dirttowncab.deck.streamDeckPlugin**. Accept the installation and the matching bundled profile. If updating the community version, keep your existing profile.
 3. Select the profile in Stream Deck. Load a site, get into a stock machine and unpause. Look for **LIVE** at the upper right. Keep Dirt Town in front and try **View** while parked.
 
@@ -23,6 +23,18 @@ Want to try it first? Open **Preview.html** in the extracted folder for an inter
 A thin outline around all four sides marks a **read-only** key. Look for a short bar at the top of a control and a double bar on a hold control. The gold **Tap to Set** strip opens a number pad. While a selection menu is open, the upper rows keep their readings and show which keys are temporarily read-only.
 
 **Grid** follows the live **ON**, **OFF** or **AUTO** setting even when you change it with a controller or keyboard. In **AUTO**, Dirt Town decides when to draw the grid. If live data is unavailable, the key shows the saved mode or a grid icon.
+
+## Set one stake height and check cut or fill
+
+| Live mark · 0.02 m cut | Proposed mark · 0.06 m fill |
+| --- | --- |
+| [![Blue #4 at 30.920 m with the red CUT reading next to Mark Height](showcase/Stake-Offset.png)](showcase/Stake-Offset.png) | [![Mark Height keypad showing a new mark of 31.000 m and a blue FILL reading](showcase/Mark-Height.png)](showcase/Mark-Height.png) |
+
+1. Equip **Stakes**, look at a stake and press **F** in Dirt Town. The XL shows **Mark Height** and **Stake Offset** side by side. Move the mark with the mouse to watch both readings change, including in multiplayer.
+2. Tap **Mark Height** and enter the height in metres. You only need one stake. In the example, the ground is at 30.940 m. Raising the mark from 30.920 m to 31.000 m changes **0.02 m CUT** to **0.06 m FILL**.
+3. Check **New Mark** and **New Offset**. **Change** is how far the mark will move. Press **Set** to apply, or **Clear** on the keypad to see the current offset again.
+
+Dirt Town moves the mark in 2 cm steps. Entering `42.25` previews **42.260 m**. Tap **Lower** for **42.240 m**. **No Ground** means the surface couldn’t be verified.
 
 ## Drill depth and vehicle zoom
 

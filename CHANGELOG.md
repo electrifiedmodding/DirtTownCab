@@ -1,6 +1,20 @@
-# Dirt Town Cab 1.17.10 · Windows beta
+# Dirt Town Cab 1.17.12 · Windows beta
 
 Built for **Stream Deck XL**. All other Stream Deck variants, Corsair keyboards and XENEON EDGE are experimental. Free for personal, noncommercial use only.
+
+## 1.17.12 · Cut and fill on the height keypad
+
+- Open **Mark Height** to see **Stake Offset** right away. Red **CUT** means the ground is above the mark. Blue **FILL** means it’s below. **On Grade** means they match at the displayed precision.
+- Enter a height to see the projected **New Offset**. Tap **Clear** on the keypad to return to the live reading. The offline preview works the same way.
+- During mouse edits, the plugin uses the mark and ground height from the same verified sample when available. If it can’t verify the surface, **No Ground** appears on the active stake and keypad in place of a blank key.
+- Tested on a physical Stream Deck XL. The build passed 5,593 automated checks and 607 simulated panel views. All 32 keys rendered in a read-only XL profile check. Other Stream Deck models, Corsair keyboard layouts and XENEON EDGE remain experimental.
+
+## 1.17.11 · Live stake height in multiplayer
+
+- Fixed **Set** stopping after a single 2 cm step in multiplayer. The plugin checks each step against the selected stake, even when the local log hasn’t caught up. It stops if the stake changes, confirmation is lost or the game loses focus.
+- **Mark Height**, **Current** and cut/fill follow mouse adjustments while height mode stays open. You only need one stake selected with **F**. Vehicle offsets and two-stake grade calculations are unchanged.
+- The keypad and offline preview round heights to the nearest 0.020 m step. Enter `42.25` to preview **42.260 m**, or choose **Lower** for **42.240 m**. Check **New Mark** before pressing **Set**.
+- Tests include a 23-step move from 42.260 m to 41.800 m, mouse changes, rounding, delayed updates, missed confirmations and replaced stakes.
 
 ## 1.17.10 · Vehicle Zoom shows what a tap will do
 
